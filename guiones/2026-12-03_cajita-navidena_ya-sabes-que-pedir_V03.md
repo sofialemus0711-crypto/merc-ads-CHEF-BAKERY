@@ -1,4 +1,4 @@
-# Guion de video · "¿Ya sabes qué pedir para la novena?" · NAV26-CAJ-V03 · v1.1 · 3 dic 2026
+# Guion de video · "¿Ya sabes qué pedir para la novena?" · NAV26-CAJ-V03 · v1.1 · 3 dic 2026 · PASA (4,00) condicionado: no publicar sin el video de sacar productos (buñuelo partido nítido de cerca) ni sin confirmar uvas pasas
 Evaluación v1: NO PASA 3,33 (gancho 3 y contenido 3: sin comida en el primer segundo, voz y texto distintos, cierre y garantía no cabían, faltaba lo del organizador). v1.1 aplica los cambios 1–4; el 5 queda en pendientes.
 Idea de Sofía (3 dic): ella a cámara con el gancho, "mira esto", y se muestra la cajita. Recomendación aceptada: unboxing + máximo 2–3 s de producción. Armado con las tomas YA grabadas por Sofía.
 
@@ -48,7 +48,7 @@ Voz total: ~42 palabras en 25 s (unas 1,7 por segundo, cómodo). Sofía graba la
 Sin "hecho a mano": la masa del buñuelo se hace en batidora (Sofía, 3 dic). Se dice "hecho en nuestra cocina".
 Versión con dos buñuelos: no se muestra; se menciona en el texto del anuncio.
 
-## Ganchos para probar (solo cambian 0–2,5 s)
+## Ganchos para probar (solo cambian 0–3,5 s)
 - **-A (principal):** 1 s de buñuelo partiéndose + Sofía "¿Ya sabes qué pedir para la novena?" (ya grabado).
 - **-B:** 2 s de buñuelo y hojuela partiéndose, sin Sofía al inicio; ella entra directo con "Mira esto". Mismo texto.
 - **-C:** Sofía regraba: "¿Te tocó el refrigerio de la novena?" (más concreto; grabar si se puede).
