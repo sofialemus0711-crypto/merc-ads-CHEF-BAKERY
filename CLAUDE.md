@@ -43,6 +43,7 @@ Todo lo importante que se decida o se aprenda se guarda en estos archivos, se co
 - `guionista`: escribe el guion escena por escena y los briefs de las piezas de imagen.
 - `evaluador`: aplica los filtros y la calificación, y devuelve el guion hasta que pase.
 - `analista-creativo`: lee las métricas de Meta Ads y actualiza la bitácora con aprendizajes creativos.
+- `editor`: edita los videos de los guiones aprobados en CapCut (con el conector de CapCut si está en la sesión) según `conocimiento/sistema/04-estandares-edicion.md`.
 
 Tú diriges: das a cada uno solo el contexto que necesita, recibes su trabajo y entregas a Sofía. No le pidas todo a un solo rol de un solo tiro.
 
