@@ -1,4 +1,4 @@
-# Brief de imagen · "Le tocó el refrigerio" · VERSIÓN VIGENTE: v4 "mismo día con el flyer" (NAV26-CAJ-I5-D, ver al final) · EN EVALUACIÓN
+# Brief de imagen · "Le tocó el refrigerio" · VERSIÓN VIGENTE: v4.2 "mismo día con el flyer" (NAV26-CAJ-I5-D, ver al final) · APROBADO POR EVALUADOR (4,00) · pendientes: foto real, anticipación mínima, revalidar 4,9★
 (Historial: v3 NAV26-CAJ-I5-A aprobada por evaluador 4,10; versión B del 24 nov reemplazada por la v4 el 3 dic.)
 Concepto #5 aprobado por Sofía el 10 nov 2026 (guiones/2026-11-10_navidad_conceptos-ronda2-frio.md). Formato de publicidad/10-anuncios-de-imagen.md. Escrito por el guionista. [REEMPLAZAR] = dato por confirmar. Hipótesis a probar (bitácora vacía).
 
@@ -118,8 +118,8 @@ CTR de enlace, conversaciones por WhatsApp, costo por conversación; compartidos
 - Pendiente: re-evaluar con el evaluador antes de diseñar (cambió la versión principal y la foto).
 
 
-## v4.1 · "Mismo día con el flyer" · NAV26-CAJ-I5-D · pedida por Sofía (3 dic 2026) · VERSIÓN PRINCIPAL
-Historial: v4 NO PASA (evaluación 3 dic: 3,77; filtros 2 y 3). v4.1 aplica los 8 cambios del evaluador.
+## v4.2 · "Mismo día con el flyer" · NAV26-CAJ-I5-D · pedida por Sofía (3 dic 2026) · VERSIÓN PRINCIPAL
+Historial: v4 NO PASA (3,77; filtros 2 y 3). v4.1 NO PASA (3,95; solo maqueta). v4.2 aplica los 2 cambios de maqueta → PASA 4,00 (gancho 4, contenido 4, público 4, organicidad 4, confianza 4, llamado 4, producible 4). Antes de diseñar: comprobar en la maqueta que el chat cabe completo.
 Cambio de Sofía: todo pasa el mismo día y en minutos; Juli resuelve compartiendo el flyer de las Cajitas Navideñas (materiales/flyers/cajitas-navidenas-2026.jpg) y el grupo lo aprueba.
 Objetivo: mostrar que se resuelve rápido, sin cocinar, y que quien organiza queda bien. Público frío, nivel 2 → 3. Etapa: presentación.
 
@@ -141,9 +141,9 @@ Encabezado: Novena oficina 🎄 · 18 participantes · avatar lila con estrellit
 "Chat recreado" ≥ 26 px · "Desde $8.500 + impuestos · mínimo 15 · Medellín, Sabaneta y Las Palmas" ≥ 40 px (a 1080 px de ancho), Poppins, sobre franja marfil.
 
 ### Maqueta y medidas
-- 4:5 (1080 × 1350): encabezado 0–120 px · chat 120–1170 px (burbuja con recorte del flyer ≈ 820 px de ancho × 620 px de alto) · pie 1170–1350 px.
-- 9:16 (1080 × 1920): todo el contenido entre y = 270 y y = 1250 px de chat + pie hasta 1650 px; márgenes ≥ 65 px a los lados.
-- Si no cabe, se quita en este orden: primero "Aprobado 👌 Juli se lució", después el mensaje de Caro. El pie nunca se quita.
+- 4:5 (1080 × 1350): encabezado 0–120 px · chat 120–1170 px, completo, con letra de 36 px (burbuja con recorte del flyer ≈ 820 × 580 px) · pie 1170–1350 px.
+- 9:16 (1080 × 1920): chat de 270 a 1360 px · pie de 1360 a 1530 px · NADA por debajo de 1530 px (zona del botón). Márgenes ≥ 65 px a los lados.
+- Si no cabe, se quita SOLO el mensaje de Caro. "Aprobado 👌 Juli se lució" y el pie nunca se quitan.
 
 ### Vigencia
 "Hoy" + "jueves 17": el anuncio se apaga el 17 de diciembre menos la anticipación mínima [REEMPLAZAR: anticipación mínima]. No publicar después de esa fecha para no insinuar entrega de un día para otro.
