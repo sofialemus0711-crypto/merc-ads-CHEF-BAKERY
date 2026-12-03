@@ -1,4 +1,4 @@
-# Brief de imagen · "Le tocó el refrigerio" · VERSIÓN VIGENTE: v4.2 "mismo día con el flyer" (NAV26-CAJ-I5-D, ver al final) · APROBADO POR EVALUADOR (4,00) · pendientes: foto real, anticipación mínima, revalidar 4,9★
+# Brief de imagen · "Le tocó el refrigerio" · VERSIÓN VIGENTE: v4.2 "mismo día con el flyer" (NAV26-CAJ-I5-D, ver al final) · APROBADO POR EVALUADOR (4,00) · foto real CONFIRMADA por Sofía (3 dic) · pendientes: anticipación mínima, revalidar 4,9★ · PIEZA DISEÑADA
 (Historial: v3 NAV26-CAJ-I5-A aprobada por evaluador 4,10; versión B del 24 nov reemplazada por la v4 el 3 dic.)
 Concepto #5 aprobado por Sofía el 10 nov 2026 (guiones/2026-11-10_navidad_conceptos-ronda2-frio.md). Formato de publicidad/10-anuncios-de-imagen.md. Escrito por el guionista. [REEMPLAZAR] = dato por confirmar. Hipótesis a probar (bitácora vacía).
 
@@ -158,3 +158,9 @@ Clics y CTR de enlace, conversaciones y costo por conversación, guardados y com
 
 ### Uso del flyer solo
 El flyer sin chat queda como pieza para público tibio y caliente (I1/I4), con "mínimo 15" agregado.
+
+### Pieza diseñada (3 dic 2026)
+- materiales/piezas/NAV26-CAJ-I5-D_4x5.jpg (feed) y materiales/piezas/NAV26-CAJ-I5-D-H_9x16.jpg (historias).
+- Recorte del flyer: solo cajita y círculo de precio ("SOLO" cambiado por "DESDE"). Sin logo del flyer en el recorte.
+- Por espacio se quitó el mensaje de Caro (orden de recorte aprobado). Se mantienen "Aprobado 👌 Juli se lució" y el pie.
+- Tipografía Poppins; emojis Noto (Google, licencia libre); colores de marca.
