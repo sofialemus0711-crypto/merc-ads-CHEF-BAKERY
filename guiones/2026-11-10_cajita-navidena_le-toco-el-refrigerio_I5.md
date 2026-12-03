@@ -1,4 +1,5 @@
-# Brief de imagen · "Le tocó el refrigerio" · NAV26-CAJ-I5-A · APROBADO POR EVALUADOR (v3, 4,10) · pendiente visto bueno de Sofía y datos [REEMPLAZAR]
+# Brief de imagen · "Le tocó el refrigerio" · VERSIÓN VIGENTE: v4 "mismo día con el flyer" (NAV26-CAJ-I5-D, ver al final) · EN EVALUACIÓN
+(Historial: v3 NAV26-CAJ-I5-A aprobada por evaluador 4,10; versión B del 24 nov reemplazada por la v4 el 3 dic.)
 Concepto #5 aprobado por Sofía el 10 nov 2026 (guiones/2026-11-10_navidad_conceptos-ronda2-frio.md). Formato de publicidad/10-anuncios-de-imagen.md. Escrito por el guionista. [REEMPLAZAR] = dato por confirmar. Hipótesis a probar (bitácora vacía).
 
 ## 1. Ficha
@@ -115,3 +116,36 @@ CTR de enlace, conversaciones por WhatsApp, costo por conversación; compartidos
 - La conversación responde a un dolor sin extenderse, para que la gente llegue rápido a la foto de la natilla. Chat final: Mar 1 dic · Jefe Carlos: "La novena del jueves 17 la dirige Juli, con refrigerio y todo" · Juli: "¿Yo? Si yo no sé hacer ni un huevo" · Jue 17 dic · Juli: [FOTO REAL] "Llegaron. Una para cada uno" · Caro: "Ay no, Juli se lució".
 - La foto es de **una sola Cajita Navideña** abierta, de cerca (no 15–20 cajitas). La foto ocupa la mayor parte de la imagen. Las versiones A y C y el carrusel quedan sin usar por ahora.
 - Pendiente: re-evaluar con el evaluador antes de diseñar (cambió la versión principal y la foto).
+
+
+## v4 · "Mismo día con el flyer" · NAV26-CAJ-I5-D · pedida por Sofía (3 dic 2026) · VERSIÓN PRINCIPAL
+Cambio de Sofía: todo pasa el mismo día y en minutos; Juli resuelve compartiendo el flyer oficial de las Cajitas Navideñas (materiales/flyers/cajitas-navidenas-2026.jpg) y el grupo lo aprueba.
+Objetivo: mostrar que se resuelve rápido, sin cocinar, y que quien organiza queda bien (aprobación del jefe). Público frío, nivel 2 → 3.
+
+### Chat (imitación de chat de celular, sin logo ni nombre de WhatsApp; "Chat recreado" en pequeño)
+Encabezado: Novena oficina 🎄 · 18 participantes · avatar lila con estrellita.
+| Hora | Quién | Mensaje |
+|---|---|---|
+| Hoy · 9:02 | Jefe Carlos | La novena del jueves 17 la dirige Juli, con refrigerio y todo 🙏 |
+| 9:03 | Juli | ¿Yo? Si yo no sé hacer ni un huevo 😭 |
+| 9:15 | Juli | [FLYER Cajitas Navideñas, grande, casi todo el ancho] Listo, ya lo resolví 😎 Pido 20 de estas |
+| 9:16 | Caro | Ay sí, pide esas 😍 Yo quiero la de hojuela |
+| 9:16 | Jefe Carlos | Aprobado 👌 |
+- "Hoy" en vez de fecha: sirve todo diciembre. Juli PIDE el mismo día; no se insinúa entrega el mismo día (la novena es el jueves 17).
+- El flyer dentro del chat: burbuja de imagen ancha (≥ 85 % del ancho del chat). Si el precio no se lee en el celular, usar un recorte del flyer (cajita + círculo "$8.500 cada cajita").
+- 20 cajitas ≥ mínimo 15.
+
+### Debajo del chat (pie, pequeño, fuera de la captura)
+Chat recreado · Cajita Navideña · desde $8.500 + impuestos · mínimo 15 · Medellín, Sabaneta y Las Palmas
+
+### Texto del anuncio
+**Principal:** ¿Te tocó el refrigerio de la novena? Natilla, buñuelo y hojuela (o natilla con dos buñuelos) en cajita, una para cada uno. Desde $8.500 + impuestos, mínimo 15. Medellín, Sabaneta y Las Palmas; domicilio según zona. Escríbenos por WhatsApp con cuántos son y qué día; con el anticipo tu fecha queda asegurada.
+**Título:** La novena de la oficina, resuelta
+**Botón:** Enviar mensaje (WhatsApp)
+
+### Pendientes
+- Agregar "Mínimo 15" al flyer (hoy no lo dice) o confiar en el pie y el texto del anuncio.
+- Re-evaluación con el evaluador (abajo).
+
+### Uso del flyer solo
+El flyer sin chat queda como pieza para público tibio y caliente (I1/I4: producto + precio), con "mínimo 15" agregado.
