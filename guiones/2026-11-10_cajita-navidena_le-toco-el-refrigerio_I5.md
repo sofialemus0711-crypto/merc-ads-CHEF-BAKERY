@@ -164,3 +164,10 @@ El flyer sin chat queda como pieza para público tibio y caliente (I1/I4), con "
 - Recorte del flyer: solo cajita y círculo de precio ("SOLO" cambiado por "DESDE"). Sin logo del flyer en el recorte.
 - v2 de la pieza (3 dic, pedido de Sofía): chat COMPLETO (incluye a Caro) y logo C&B en el pie, a la izquierda del precio. "Chat recreado" pasa arriba a la derecha, junto a "Hoy".
 - Tipografía Poppins; emojis Noto (Google, licencia libre); colores de marca.
+
+### Cambio de estilo (3 dic 2026, pedido de Sofía): estilo WhatsApp
+- Chat con apariencia de WhatsApp: tipografía Roboto, fondo beige claro, encabezado verde, burbujas propias verdes con doble chulo azul, nombres de colores.
+- Se mantiene "Chat recreado" arriba a la derecha.
+- No se usa el logo ni el nombre de WhatsApp, ni su fondo de dibujos exacto (son de otra marca).
+- El pie sigue siendo de C&B: logo + "Desde $8.500 + impuestos · mínimo 15" y "Medellín, Sabaneta y Las Palmas" en Poppins.
+- Archivos: `materiales/piezas/NAV26-CAJ-I5-D_4x5.jpg` y `NAV26-CAJ-I5-D-H_9x16.jpg` (reemplazan la versión con estilo de marca).
