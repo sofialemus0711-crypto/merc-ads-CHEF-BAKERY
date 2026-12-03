@@ -189,9 +189,10 @@ Base: nota de voz real de Paula (26 nov, 0:57) y su transcripción de WhatsApp, 
 "Cuánto me encanta recordar la Navidad, mi familia es muy grande. Tenemos varios primos, tíos y en la casa de los abuelos había un patio donde montaban a leña una paila grande y mi abuela se encargaba de hacer el manjar blanco [la transcripción dice "Maal blanco"] con una sola ayuda porque ya era muy celosa, decía que si metía mal la mano se podía [¿avinagrar? la transcripción dice "vinagre"] la mezcla. Y eran horas y horas y horas de todo el proceso mientras nosotros jugábamos mientras escuchábamos música navideña, pero pendientes de que estuviera esa mezcla rápido. Cuando ya nos decían ya estuvo y sacaban todo, nos dejaban la paila [dice "pila"] y todos corríamos con una cuchara a rasparla la olla como dice y ese recuerdo siempre estará en mi mente. Porque la Navidad huele y sabe a amor, amor de familia."
 
 Evaluación v3 (3 dic): NO PASA, 3,40 (gancho 3, contenido 3,5). Fallas: gancho enterrado (las cucharas estaban en el seg. 12), cita alterada, insinuaba que la cajita lleva lo de la abuela (manjar blanco), 28 s largo, no se veían buñuelo ni hojuela. Se reescribe como v3.1.
-Quién habla: Paula Andrea Carmona, dueña y chef de C&B y mamá de Sofía (01-contexto). La firma "— Paula, Chef & Bakery" es correcta.
+Quién habla: Paula Andrea Carmona, dueña y chef de C&B y mamá de Sofía (01-contexto, confirmado por Sofía). La firma "— Paula, Chef & Bakery" es correcta.
 
-# v3.1 · "La paila de la abuela" · 24 s
+# v3.2 · "La paila de la abuela" · 24 s · PASA (4,00, re-evaluación 3 dic)
+v3.1: NO PASA 3,95 (el audio no cabía: 43 palabras ≈ 18 s en 11 s). v3.2 recorta el audio, pone condición a la toma P1 y corrige la fuente.
 ## Ficha
 | Campo | Contenido |
 |---|---|
@@ -207,16 +208,16 @@ Quién habla: Paula Andrea Carmona, dueña y chef de C&B y mamá de Sofía (01-c
 | Tiempo | Imagen | Voz o audio | Texto en pantalla |
 |---|---|---|---|
 | 0,0–3,0 | Cuadro 0 ya en acción: 3–4 manos con cucharas raspan el fondo de la paila (u olla) vacía de natilla; sonido de cuchara contra metal y risas | Audio de Paula: "…todos corríamos con una cuchara a rasparla" | En diciembre, lo mejor era raspar la paila |
-| 3,0–6,0 | Fuego y paila con vapor a contraluz; si existe, 1,5 s de foto vieja real de la familia | Audio: "En la casa de los abuelos… montaban a leña una paila grande" (corte en edición) | El manjar blanco de mi abuela |
-| 6,0–9,0 | Mecedor revolviendo muy cerca, burbuja que revienta | Audio: "…mi abuela se encargaba de hacer el manjar blanco… ya era muy celosa" | Era muy celosa con su paila |
-| 9,0–11,0 | Cocina de Belén hoy: natilla cuajada cortada en cuadros | Audio: "Porque la Navidad huele y sabe a amor, amor de familia." | Hoy, en nuestra cocina de Belén |
+| 3,0–6,0 | Si existe, foto vieja real de la familia o la casa (preferida); si no, fuego y paila con vapor a contraluz | Audio: "…montaban a leña una paila grande" (~2,5 s) | El manjar blanco de mi abuela |
+| 6,0–9,0 | Mecedor revolviendo muy cerca, burbuja que revienta | Audio: "…mi abuela… ya era muy celosa" (~2,5 s) | Era muy celosa con su paila |
+| 9,0–11,0 | Cocina de Belén hoy: natilla cuajada cortada en cuadros | Sonido real de la cocina, sin voz | Hoy, en nuestra cocina de Belén |
 | 11,0–13,0 | Buñuelo partido con las dos manos; hojuela que cruje y suelta migas | Sonido real, sin voz | Natilla, buñuelo y hojuela |
-| 13,0–15,5 | Manos arman y cierran la cajita | Paula (frase nueva): "Hoy lo llevamos a la novena de tu oficina." | Para la novena de tu oficina |
+| 13,0–15,5 | Manos arman y cierran la cajita | Paula (frase nueva): "Hoy hacemos natilla y buñuelos para la novena de tu oficina." (medir: 2,5–3 s; si no cabe, pasar 0,5 s del plano de oficina) | Para la novena de tu oficina |
 | 15,5–18,5 | Oficina: la organizadora reparte; un compañero le levanta la cajita en señal de gracias y ella sonríe | Sin voz: risas y ambiente real | (sin texto) |
 | 18,5–21,0 | Ella abre su cajita | Paula: "Escríbenos por WhatsApp con el día de tu novena." | Escríbenos con el día de tu novena |
 | 21,0–24,0 | Misma toma, monograma C&B pequeño | Ambiente | Cajita Navideña · desde $8.500 + impuestos / Mínimo 15 · Medellín, Sabaneta y Las Palmas |
 
-Voz total: ~9 s de audio original + 2 frases nuevas (~5 s). 6 s sin voz.
+Voz total: ~8 s de audio original (3 cortes) + 2 frases nuevas (~5,5 s). El editor mide cada corte en la nota de voz real antes de armar. "Porque la Navidad huele y sabe a amor, amor de familia" sale del video por tiempo y pasa al texto del anuncio y a la versión larga.
 Honestidad: en pantalla dice claro que lo de la abuela era **manjar blanco** y que lo de hoy es **natilla, buñuelo y hojuela**. No se dice que C&B revuelve por horas ni que es la receta de la abuela. Los cortes del audio no cambian lo que ella dijo; el texto en pantalla es resumen, no cita.
 Lo que no se usa del audio: "mi familia es muy grande…", "con una sola ayuda", "horas y horas… música navideña", "ese recuerdo siempre estará en mi mente". El audio completo (57 s) queda para tibio o publicación sin pauta.
 
@@ -226,7 +227,7 @@ Lo que no se usa del audio: "mi familia es muy grande…", "con una sola ayuda",
 - **-C:** cucharas, 2 s solo con sonido + "¿A quién le tocaba raspar la paila en su casa?" (invita a comentar).
 
 ## Texto del anuncio
-- Principal: En la casa de mis abuelos montaban a leña una paila grande en el patio. Mi abuela hacía el manjar blanco "con una sola ayuda, porque ya era muy celosa", y cuando decían "ya estuvo", todos corríamos con una cuchara a rasparla. — Paula, Chef & Bakery
+- Principal: En la casa de mis abuelos montaban a leña una paila grande en el patio. Mi abuela hacía el manjar blanco "con una sola ayuda, porque ya era muy celosa", y cuando decían "ya estuvo", todos corríamos con una cuchara a rasparla. Porque la Navidad huele y sabe a amor, amor de familia." — Paula, Chef & Bakery
   Hoy hacemos natilla, buñuelo y hojuela en nuestra cocina de Belén y los llevamos en cajita a la novena de tu oficina. Desde $8.500 + impuestos, mínimo 15. Medellín, Sabaneta y Las Palmas; domicilio según zona. Con el anticipo, tu fecha queda asegurada.
   Escríbenos por WhatsApp con cuántos son y el día de tu novena.
 - Título: El sabor de la novena de siempre, listo para repartir.
@@ -235,7 +236,7 @@ Lo que no se usa del audio: "mi familia es muy grande…", "con una sola ayuda",
 ## Tomas
 | # | Toma | Cuántas |
 |---|---|---|
-| P1 | Cucharas raspando la paila u olla vacía (es el gancho: arrancar con la acción en curso), con risas reales; familia o equipo con autorización | 8 |
+| P1 | Cucharas raspando la paila u olla vacía con residuo de natilla visible, ya en movimiento desde el cuadro 0, con risas reales; familia o equipo con autorización. Si ninguna queda excelente, la principal es la -B | 8 |
 | P2 | Fuego y paila con vapor a contraluz | 4 |
 | P3 | Mecedor revolviendo y burbuja | 5 |
 | P4 | Natilla cuajada en cuadros | 3 |

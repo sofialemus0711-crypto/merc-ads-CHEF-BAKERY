@@ -4,7 +4,7 @@ Resumen de producción armado el 30 nov 2026 con los guiones aprobados. El detal
 | Pieza | Código | Estado | Qué hay que hacer |
 |---|---|---|---|
 | Video "Una cajita por dentro", corte frío | NAV26-CAJ-V02F-A | ✅ Aprobado por el evaluador (4,05). Falta tu visto bueno final | **Grabar** (1–1,5 h, una mesa y un celular) |
-| Video "Cuando olía a buñuelo" | NAV26-CAJ-V01 | ⏸ En pausa: falta la historia real de tu mamá | Conseguir la historia y luego grabar |
+| Video "La paila de la abuela" (v3.2, 24 s) | NAV26-CAJ-V01 | ✅ Aprobado por el evaluador (4,00) con el recuerdo real de tu mamá. Falta tu visto bueno | Grabar; ver guion completo en guiones/2026-11-24_cajita-navidena_cuando-olia-a-bunuelo_V01.md |
 | Imagen "Le tocó el refrigerio", versión B | NAV26-CAJ-I5-B | Falta volver a evaluarla (cambió la versión y la foto) | Tomar **una foto** de una Cajita Navideña abierta, de cerca |
 
 Lanzamiento sugerido: 1.ª o 2.ª semana de diciembre (la novena va del 16 al 24).

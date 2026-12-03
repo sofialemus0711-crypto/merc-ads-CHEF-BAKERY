@@ -70,6 +70,7 @@ FUENTE PRINCIPAL DE PRODUCTOS Y PRECIOS: 04-catalogo-navidad-2026.md (si hay dif
 
 ## Producción y pauta
 - Paula sale a cámara. Se graba con celular.
+- Paula Andrea Carmona es la dueña y chef de C&B y la mamá de Sofía (confirmado por Sofía). Su recuerdo de la paila de la abuela está en guiones/ (V01 v3.2).
 - CONFIRMADO (10 nov 2026, Sofía): el equipo de C&B puede actuar en los videos (por ejemplo, como empleados de oficina en los sketches).
 - Presupuesto Meta Ads: $900.000 COP al mes.
 
