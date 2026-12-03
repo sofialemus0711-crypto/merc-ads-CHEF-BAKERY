@@ -130,7 +130,7 @@ Encabezado: Novena oficina 🎄 · 18 participantes · avatar lila con estrellit
 | Hoy · 9:02 | Jefe Carlos | La novena del jueves 17 la dirige Juli, con refrigerio y todo |
 | 9:03 | Juli | ¿Yo? Si yo no sé hacer ni un huevo 😭 |
 | 9:15 | Juli | [RECORTE DEL FLYER: solo la foto de la cajita, el círculo del precio y el logo; SIN la franja de opciones ni el pie con teléfono e Instagram] Listo, ya lo resolví. Pido 20 de estas |
-| 9:16 | Caro | Ay sí, pide esas, esa natilla se ve divina |
+| 9:16 | Caro | Ay sí, pide esas, esa natilla se ve deliciosa |
 | 9:16 | Jefe Carlos | Aprobado 👌 Juli se lució |
 - Emojis: solo 🎄, 😭 y 👌.
 - En el círculo del recorte, si se puede editar para esta pieza: "Desde $8.500" en vez de "Solo $8.500".
