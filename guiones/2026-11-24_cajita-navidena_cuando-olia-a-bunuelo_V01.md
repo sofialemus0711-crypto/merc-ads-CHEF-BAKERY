@@ -1,4 +1,4 @@
-# Guion de video · "Cuando olía a buñuelo" · NAV26-CAJ-V01-A · v2.1 · PASA CONDICIONADO (4,00) al recuerdo real de Paula · EN PAUSA (Sofía, 24 nov: se termina cuando consiga la historia de Paula)
+# Guion de video · "La paila de la abuela" (antes "Cuando olía a buñuelo") · NAV26-CAJ-V01 · v3 (3 dic 2026) · con el recuerdo real de Paula · ver sección v3 al final; lo anterior queda como historial
 Evaluación 2 (24 nov): NO PASA hoy (el centro es [REEMPLAZAR]); PASA condicionado con 4,00 si (1) el recuerdo tiene persona, objeto y acción concretos en 14–18 palabras dichas, (2) T1 queda excelente, (3) el último cartel dura 22,0–24,0 s (aplicado en v2.1: video de 24 s). Cuando llegue el recuerdo se re-evalúa solo el contenido. La -D se reescribió como versión independiente (sección 3b) y se evalúa aparte.
 Concepto #1 aprobado por Sofía el 24 nov 2026 (guiones/2026-11-24_cajita-navidena_conceptos-ronda5-videos.md). [REEMPLAZAR] = por confirmar. Todo es hipótesis (bitácora vacía).
 Historial: v1 NO PASA en evaluación 1 (3,18; gancho 3, contenido 3). v2 aplica los cambios obligatorios 1–4 y 6–8. El cambio 5 (recuerdo real de Paula) sigue pendiente: sin él, la A no se graba y la principal pasa a ser la -D.
@@ -178,3 +178,84 @@ Tipos que mejor funcionan, en orden de recomendación (todo debe ser real, nada 
 5. El año que casi no se pudo y se salvó: se fue la luz, la natilla no cuajaba y la familia lo resolvió junta.
 Evitar: historias tristes o de pérdidas muy fuertes (no caben en 25 s de anuncio), frases generales sin hecho concreto, y nada sobre permisos o certificaciones.
 Cómo grabarla: nota de voz con el celular, en un cuarto sin eco; que la cuente como a una amiga, sin leer; 1–3 minutos libres. Fecha límite sugerida: antes del 1 dic para grabar el video antes del 4 dic.
+
+
+---
+
+# v3 · "La paila de la abuela" · 28 s · 3 dic 2026
+Base: nota de voz real de Paula (26 nov, 0:57) y su transcripción de WhatsApp, enviada por Sofía el 3 dic. No se agrega nada que ella no haya dicho; las frases de la voz son cortes de su audio.
+
+## Transcripción (tal cual, con dudas marcadas)
+"Cuánto me encanta recordar la Navidad, mi familia es muy grande. Tenemos varios primos, tíos y en la casa de los abuelos había un patio donde montaban a leña una paila grande y mi abuela se encargaba de hacer el manjar blanco [la transcripción dice "Maal blanco"] con una sola ayuda porque ya era muy celosa, decía que si metía mal la mano se podía [¿avinagrar? la transcripción dice "vinagre"] la mezcla. Y eran horas y horas y horas de todo el proceso mientras nosotros jugábamos mientras escuchábamos música navideña, pero pendientes de que estuviera esa mezcla rápido. Cuando ya nos decían ya estuvo y sacaban todo, nos dejaban la paila [dice "pila"] y todos corríamos con una cuchara a rasparla la olla como dice y ese recuerdo siempre estará en mi mente. Porque la Navidad huele y sabe a amor, amor de familia."
+
+Evaluación v3 (3 dic): NO PASA, 3,40 (gancho 3, contenido 3,5). Fallas: gancho enterrado (las cucharas estaban en el seg. 12), cita alterada, insinuaba que la cajita lleva lo de la abuela (manjar blanco), 28 s largo, no se veían buñuelo ni hojuela. Se reescribe como v3.1.
+Quién habla: Paula Andrea Carmona, dueña y chef de C&B y mamá de Sofía (01-contexto). La firma "— Paula, Chef & Bakery" es correcta.
+
+# v3.1 · "La paila de la abuela" · 24 s
+## Ficha
+| Campo | Contenido |
+|---|---|
+| Producto | Cajita Navideña (natilla + buñuelo + hojuela, o natilla + dos buñuelos) · desde $8.500 + impuestos · mínimo 15 |
+| Público | Frío: personas de oficina en Medellín, Sabaneta y Las Palmas que organizan la novena |
+| Nivel | 1 · inconsciente: historia primero, producto desde el seg. 9 y precio solo al final |
+| Etapa | Presentación |
+| Estructura | #11 Storytime (arranca por el pico) + #6 Proceso con sonido real |
+| Duración | 24 s (del audio de 57 s se usan unos 9 s) |
+| Formato | 9:16, celular, voz real de Paula (su nota de voz), sonido real, texto desde el cuadro 0 |
+
+## Escena por escena
+| Tiempo | Imagen | Voz o audio | Texto en pantalla |
+|---|---|---|---|
+| 0,0–3,0 | Cuadro 0 ya en acción: 3–4 manos con cucharas raspan el fondo de la paila (u olla) vacía de natilla; sonido de cuchara contra metal y risas | Audio de Paula: "…todos corríamos con una cuchara a rasparla" | En diciembre, lo mejor era raspar la paila |
+| 3,0–6,0 | Fuego y paila con vapor a contraluz; si existe, 1,5 s de foto vieja real de la familia | Audio: "En la casa de los abuelos… montaban a leña una paila grande" (corte en edición) | El manjar blanco de mi abuela |
+| 6,0–9,0 | Mecedor revolviendo muy cerca, burbuja que revienta | Audio: "…mi abuela se encargaba de hacer el manjar blanco… ya era muy celosa" | Era muy celosa con su paila |
+| 9,0–11,0 | Cocina de Belén hoy: natilla cuajada cortada en cuadros | Audio: "Porque la Navidad huele y sabe a amor, amor de familia." | Hoy, en nuestra cocina de Belén |
+| 11,0–13,0 | Buñuelo partido con las dos manos; hojuela que cruje y suelta migas | Sonido real, sin voz | Natilla, buñuelo y hojuela |
+| 13,0–15,5 | Manos arman y cierran la cajita | Paula (frase nueva): "Hoy lo llevamos a la novena de tu oficina." | Para la novena de tu oficina |
+| 15,5–18,5 | Oficina: la organizadora reparte; un compañero le levanta la cajita en señal de gracias y ella sonríe | Sin voz: risas y ambiente real | (sin texto) |
+| 18,5–21,0 | Ella abre su cajita | Paula: "Escríbenos por WhatsApp con el día de tu novena." | Escríbenos con el día de tu novena |
+| 21,0–24,0 | Misma toma, monograma C&B pequeño | Ambiente | Cajita Navideña · desde $8.500 + impuestos / Mínimo 15 · Medellín, Sabaneta y Las Palmas |
+
+Voz total: ~9 s de audio original + 2 frases nuevas (~5 s). 6 s sin voz.
+Honestidad: en pantalla dice claro que lo de la abuela era **manjar blanco** y que lo de hoy es **natilla, buñuelo y hojuela**. No se dice que C&B revuelve por horas ni que es la receta de la abuela. Los cortes del audio no cambian lo que ella dijo; el texto en pantalla es resumen, no cita.
+Lo que no se usa del audio: "mi familia es muy grande…", "con una sola ayuda", "horas y horas… música navideña", "ese recuerdo siempre estará en mi mente". El audio completo (57 s) queda para tibio o publicación sin pauta.
+
+## Ganchos para probar (solo cambian 0–3 s)
+- **-A (principal):** cucharas raspando la paila + "En diciembre, lo mejor era raspar la paila".
+- **-B:** mecedor y burbuja + audio "mi abuela… ya era muy celosa" + "Mi abuela era muy celosa con su paila".
+- **-C:** cucharas, 2 s solo con sonido + "¿A quién le tocaba raspar la paila en su casa?" (invita a comentar).
+
+## Texto del anuncio
+- Principal: En la casa de mis abuelos montaban a leña una paila grande en el patio. Mi abuela hacía el manjar blanco "con una sola ayuda, porque ya era muy celosa", y cuando decían "ya estuvo", todos corríamos con una cuchara a rasparla. — Paula, Chef & Bakery
+  Hoy hacemos natilla, buñuelo y hojuela en nuestra cocina de Belén y los llevamos en cajita a la novena de tu oficina. Desde $8.500 + impuestos, mínimo 15. Medellín, Sabaneta y Las Palmas; domicilio según zona. Con el anticipo, tu fecha queda asegurada.
+  Escríbenos por WhatsApp con cuántos son y el día de tu novena.
+- Título: El sabor de la novena de siempre, listo para repartir.
+- Botón: Enviar mensaje (WhatsApp).
+
+## Tomas
+| # | Toma | Cuántas |
+|---|---|---|
+| P1 | Cucharas raspando la paila u olla vacía (es el gancho: arrancar con la acción en curso), con risas reales; familia o equipo con autorización | 8 |
+| P2 | Fuego y paila con vapor a contraluz | 4 |
+| P3 | Mecedor revolviendo y burbuja | 5 |
+| P4 | Natilla cuajada en cuadros | 3 |
+| P5 | Buñuelo partido y hojuela con migas (pueden servir T4 y T5 del V02F) | 4 + 4 |
+| P6 | Armado y cierre de la cajita | 4 |
+| P7 | Oficina: reparte, compañero le levanta la cajita, ella sonríe y abre la suya (5 s extra para el cartel) | 5 |
+| V | Paula: las 2 frases nuevas, 3 veces, contadas | 3 |
+| Audio | Nota de voz original si se oye limpia; si no, Paula vuelve a contar solo esos fragmentos, sin leer | — |
+Para no repetir con el V02F: grabar buñuelo y hojuela sobre otra superficie.
+
+## Base de la v3.1
+- [La empresa] Recuerdo real de Paula, nota de voz del 26 nov y transcripción de WhatsApp (3 dic).
+- [Lectura] El gancho es el pico de la historia (cucharas raspando): acción en curso y sonido desde el cuadro 0 detienen el scroll (publicidad/03 y 07 #11); "raspar la paila" es una experiencia muy común en las casas antioqueñas en diciembre [hipótesis por validar con comentarios de la -C].
+- [Dato] Se recuerda el pico y el final (Kahneman 1993): termina en el gracias a quien organiza (regla 16).
+- [Lectura] 24 s: la evaluación 2 fijó 24 s; en frío el producto entra en el seg. 9–11 para no perder a quien se va antes.
+- Qué se mide: tasa de gancho -A vs -B vs -C; retención a los 3 s y antes del seg. 11; ThruPlays; comentarios que cuenten su propia paila (en la -C); conversaciones y mensajes que mencionen "paila" o "abuela"; costo por conversación vs el V02F.
+
+## Pendientes para Sofía (v3.1)
+1. ¿La natilla de C&B se hace en paila u olla? (P1–P3 muestran la real).
+2. ¿Hay fotos viejas reales de la familia o la casa de los abuelos?
+3. ¿Quiénes raspan la paila en P1? Autorización de imagen.
+4. ¿La nota de voz se oye limpia o se regraban los fragmentos?
+5. Anticipación mínima para pedir.
