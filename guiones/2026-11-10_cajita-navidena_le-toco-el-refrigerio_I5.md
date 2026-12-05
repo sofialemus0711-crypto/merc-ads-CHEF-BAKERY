@@ -115,3 +115,24 @@ CTR de enlace, conversaciones por WhatsApp, costo por conversación; compartidos
 - La conversación responde a un dolor sin extenderse, para que la gente llegue rápido a la foto de la natilla. Chat final: Mar 1 dic · Jefe Carlos: "La novena del jueves 17 la dirige Juli, con refrigerio y todo" · Juli: "¿Yo? Si yo no sé hacer ni un huevo" · Jue 17 dic · Juli: [FOTO REAL] "Llegaron. Una para cada uno" · Caro: "Ay no, Juli se lució".
 - La foto es de **una sola Cajita Navideña** abierta, de cerca (no 15–20 cajitas). La foto ocupa la mayor parte de la imagen. Las versiones A y C y el carrusel quedan sin usar por ahora.
 - Pendiente: re-evaluar con el evaluador antes de diseñar (cambió la versión principal y la foto).
+
+## v4 · 5 dic 2026 · Más llamativa y con la caja directa (pedido de Sofía)
+Pedido: "que la imagen del chat se vea más llamativa; cuando diga 'listo, ya lo resolví, pido 20 de estas' ponerle signos de exclamación, o poner directamente la imagen de la caja, ya que necesito clientes". Decisión del director: las dos cosas. La foto de la caja va en el mensaje de Juli, el mismo día del problema, y lleva exclamación.
+
+Chat final (igual en 4:5 y 9:16; termina en la foto):
+| Quién | Mensaje | Hora |
+|---|---|---|
+| Separador | Martes 1 de dic. | |
+| Jefe Carlos | El refrigerio de la novena del 17 lo pone Juli (en una línea, para dejarle espacio a la foto) | 9:14 a. m. |
+| Juli | ¿Yo? Si yo no sé hacer ni un huevo 😱 | 9:15 a. m. |
+| Juli | [FOTO REAL grande: 1 Cajita Navideña abierta] ¡Resuelto! Pedí 20 de estas pa'l 17 🙌 · reacción 😍 14 | 9:41 a. m. |
+Encabezado: "Novena oficina 🎄" · 20 participantes ("pido 20" refuerza el mínimo de 15).
+
+Visual: chat a pantalla completa (no teléfono inclinado); burbujas 36 px en peso normal, nombres 26, horas 22; foto a todo el ancho: 936 × 660 px en 4:5 (42 %) y 936 × 630 px en 9:16 (≈ 28 %). Es una decisión aceptada: en 9:16 no se llega al ≥ 40 % del brief v3 sin meterse en las zonas que ocupa Meta. "¡Ay no, Juli se lució!" sale porque quita espacio a la foto; queda para el texto del anuncio o una variante. Precio solo una vez, en una píldora lila del pie. Sin sticker de precio sobre la foto, porque en público frío "grita anuncio" (evaluador). Pie: "Si te toca el refrigerio, ya sabes qué llevar." (Cormorant 52, una línea) + píldora "Cajita Navideña desde $8.500 + impuestos · mínimo 15" + "Chat recreado · cajita real · Medellín, Sabaneta y Las Palmas" + monograma. Texto del anuncio: V2 (con garantías). En 9:16 el contenido va entre 240 y 1530 px.
+Bocetos (con un recuadro donde va la foto real): guiones/maquetas/NAV26-CAJ-I5-B_boceto-4x5.png y NAV26-CAJ-I5-B_boceto-9x16.png (el HTML queda al lado).
+
+Evaluación v4 (1): NO PASA, 3,67. Tenía sticker de precio, "¡Listo, ya lo resolví!" sonaba a folleto, 8 emojis, teléfono inclinado y no cabía en 4:5. Se aplicaron los cambios obligatorios: "¡Resuelto! Pedí 20 de estas pa'l jueves 🙌", menos emojis, precio en un solo lugar, chat plano y texto V2.
+
+Evaluación v4 (2): NO PASA. La foto quedaba pequeña (18 % en 4:5), el titular tenía 46 px y el monograma chocaba. Se puso la foto a todo el ancho, Carlos en una línea, el titular en 52 px y el monograma abajo a la derecha. Se quitó a Caro en los dos formatos.
+Evaluación v4 (3): PASA, 4,0 (gancho 4, contenido 4), con 3 arreglos ya aplicados: "pa'l 17" en vez de "pa'l jueves" (sin el separador del 17, "jueves" se leería como el 3 de diciembre e insinuaría entrega en 2 días), la foto en 9:16 a 630 px para que la reacción no quede cortada y el porcentaje de la foto en 9:16 escrito como decisión. Riesgo a medir: sin Caro, el "Juli se lució" solo se sugiere con la reacción.
+Título del documento: v4 APROBADA POR EVALUADOR (4,0) · falta el visto bueno de Sofía y la foto real.
