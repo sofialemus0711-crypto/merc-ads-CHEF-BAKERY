@@ -2,9 +2,55 @@
 Formato y reglas: ../sistema/02-bitacora-aprendizaje.md. Nunca se borra nada; si un aprendizaje se contradice, se marca y se explica.
 
 ## Registro por anuncio
+Fuente: revisión histórica del 14 dic 2026 (informes/2026-12-14_revision-historica-campanas.md). Tasa de gancho: reproducciones de 3 s ÷ impresiones del conjunto (solo cuando el conjunto tiene un único video); si no, "≈" = llegan al 25 % ÷ impresiones (aproximación propia). Retención: ThruPlay ÷ 3 s del conjunto, o "≈" ThruPlay ÷ impresiones por anuncio. CTR = CTR de enlace. Cotizaciones, ventas y valor: sin datos (el Centro de Control no tiene contactos marcados "Meta Ads").
+
 | Código | Fechas | Producto | Público | Etapa | Estructura | Gancho | Gasto | Tasa gancho | Retención | CTR | Conversaciones | Costo/conv. | Cotizaciones | Ventas | Valor | Aprendizaje | Confianza |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2025-MES-V (Mesas de postres sal y dulce) | 10–17 ago 2025 | Mesas de sal y dulce | Frío | Descubrimiento | Sin dato (pieza anterior al sistema) | Sin dato (video de catálogo) | $56.577 | 23,8 % (conjunto de 3 videos) · ≈12,3 % | 27,0 % (conjunto) · ≈7,1 % | 2,86 % | Objetivo clics: 458 clics | $124 por clic | Sin dato | Sin dato | Sin dato | Se va el 71 % entre el 50 % y el 75 % del video | Baja |
+| 2025-EST-V (Estaciones de café y refrigerios) | 10–17 ago 2025 | Estaciones / refrigerios | Frío | Descubrimiento | Sin dato | Sin dato | $40.356 | ≈9,5 % (el más bajo) | ≈5,3 % | 2,51 % | 335 clics | $120 por clic | Sin dato | Sin dato | Sin dato | Gancho más bajo de la cuenta; caída del 67 % entre 50 % y 75 % | Baja |
+| 2025-EVE-V (Eventos sociales) | 10–17 ago 2025 | Eventos | Frío | Descubrimiento | Sin dato | Sin dato | $11.176 | ≈18,5 % | ≈7,8 % | 2,96 % | 91 clics | $123 por clic | Sin dato | Sin dato | Sin dato | Caída del 76 % entre 75 % y 95 % | Baja |
+| ALM26-I (Almuerzos empresariales, cuenta 861302818258043) | 22 jul – ago 2026 | Almuerzos (lunch bowls) | Sin dato | Sin dato | Imagen de producto + texto directo | "Lunch bowls Premium para reuniones, capacitaciones y empresas" | $88.507 | — (imagen) | — | 1,81 % | 47 | $1.883 | Sin dato | Sin dato | Sin dato | Imagen directa de producto trajo conversaciones a costo por debajo del promedio | Media (más de 7 días, 47 conv.) |
+| OCT26-MES-I (imagen-comparacion, conjunto Chef B) | 4–7 oct 2026 | Mesas de sal y dulce | Frío | Descubrimiento | Contraste (eventos que se olvidan vs. que se recuerdan) | "Hay eventos que la gente olvida antes de llegar a casa" | $20.631 | — (imagen) | — | 2,99 % | 13 | $1.587 | Sin dato | Sin dato | Sin dato | Mejor conv./1.000 impr. de la cuenta (14,4) | Baja (pista: 4 días, 902 impr.) |
+| OCT26-MES-V (video-corona, conjunto Chef B) | 4–7 oct 2026 | Mesas de sal y dulce | Frío | Descubrimiento | Testimonio citado | "Muchas personas llegan a nosotros con la misma preocupación…" (texto) | $22.961 | 34,2 % | 20,5 % | 0,71 % | 6 | $3.827 | Sin dato | Sin dato | Sin dato | Gancha bien pero lleva a escribir la mitad que la imagen del mismo conjunto | Baja (pista) |
+| OCT26-MES-V (video-corona, conjunto Advantage IA) | 4–7 oct 2026 | Mesas de sal y dulce | Abierto (Advantage) | Descubrimiento | Igual | Igual | $15.020 | 28,2 % | 16,4 % | 0,56 % | 1 | $15.020 | Sin dato | Sin dato | Sin dato | Mismo video, 4 veces más caro que en Chef B: problema de público | Baja (pista: 539 impr.) |
+| NAV26-CAJ-01-A / -B (imagen "novena resuelta") | 5–9 dic 2026 | Cajita Navideña | A abierto / B empresas | Descubrimiento | Pregunta-problema (#1) | "¿Te tocó el refrigerio de la novena y no sabes qué llevar?" | $6.615 | — (imagen) | — | 2,36 % | 6 | $1.103 | Sin dato | Sin dato | Sin dato | Conversación más barata de la campaña, pero solo 467 impresiones | Baja (pista) |
+| NAV26-CAJ-02-A / -B (video 29 s "desde 8.500") | 5–9 dic 2026 | Cajita Navideña | A abierto / B empresas | Descubrimiento | Sin confirmar (código no coincide con guiones del repo) | Texto: "¿Buscas un detalle navideño para tu equipo o tus clientes? Crunchy por fuera, suave por dentro" | $108.961 | 32–34 % (conjunto) · ≈15,9 % | 24–25 % (conjunto) · ≈7,9 % | 1,33 % | 51 | $2.136 | Sin dato | Sin dato | Sin dato | Producto + precio + "Escríbenos y cotiza" trajo el 84 % de las conversaciones de la campaña | Baja (5 días; 51 conv. en total) |
+| NAV26-CAJ-03-A / -B (video 24 s "fecha asegurada") | 5–9 dic 2026 | Cajita Navideña | A abierto / B empresas | Descubrimiento | Sin confirmar | A: "¿Buscas un detalle navideño…?" · B: "¿Te preocupa quién prepare y empaque las cajitas de tu novena a última hora?" | $27.892 | ≈20,9 % | ≈9,7 % | 0,78 % | 4 | $6.973 | Sin dato | Sin dato | Sin dato | Retuvo mejor que CAJ-02 pero hizo escribir a la mitad por impresión | Baja (pista: 1.026 impr.) |
 
 ## Aprendizajes acumulados
 (Qué probamos → qué pasó → qué creemos → confianza → qué hacemos distinto)
-- Ninguno todavía. Primera ronda: Navidad 2026.
+
+### Revisión histórica · 14 dic 2026 (todas las campañas, ago 2025 – dic 2026)
+1. **Imagen vs. video.** Probamos imágenes estáticas junto a videos en las mismas campañas (oct y dic 2026) → las imágenes hicieron 19 conversaciones a $1.441 c/u (13,8 por 1.000 impresiones) y los videos 62 a $2.820 (6,2 por 1.000); almuerzos (solo imagen) $1.883 → creemos que una imagen pone producto, precio y botón en el primer segundo, y eso mueve a escribir más que un video que lo deja para después → confianza **baja-media** (se repite en 2 rondas, pero las imágenes recibieron poca entrega: 467 y 914 impresiones) → siempre acompañar cada video con 1–2 imágenes y pedir que tengan entrega mínima para medirlas.
+2. **Gancho de video.** Medimos reproducciones de 3 s ÷ impresiones en 3 rondas → 24 % (ago 2025), 28–34 % (oct 2026), 32–34 % (dic 2026), por encima de la mediana externa de 20,9 % → creemos que los primeros 3 s no son el cuello de botella → confianza **media** → no gastar esfuerzo en reescribir ganchos que ya funcionan; el trabajo está en lo que sigue.
+3. **Atención real vs. duración.** Videos de 20–29 s → tiempo promedio de 3–6 s; entre el 74 % y el 88 % se va antes del 25 % del video; solo del 2 % al 6 % llega al 95 % → creemos que lo que se dice después del segundo 5–7 casi nadie lo ve → confianza **media** (8 videos, 3 rondas) → producto, precio "desde" y llamado a escribir antes del segundo 5; probar cortes de 12–15 s.
+4. **Mirar no es escribir.** El video "fecha asegurada" (CAJ-03) retuvo mejor que "desde 8.500" (CAJ-02): ThruPlay 9,7 % vs. 7,9 % de las impresiones, pero hizo 3,9 conversaciones por 1.000 impresiones frente a 7,1 → creemos que el mensaje de producto concreto + precio + "Escríbenos y cotiza" mueve más que garantía/fecha + "Reserva tu fecha" → confianza **baja** (pista: CAJ-03 solo 1.026 impresiones, 5 días) → la garantía de fecha va como apoyo dentro de un video de producto, no como mensaje central; juzgar cada pieza por conversaciones por 1.000 impresiones, no solo por retención.
+5. **Público vs. creativo.** El mismo video de mesas en "Advantage IA" costó $15.020 por conversación y en el público "Chef B" $3.827 → el problema ahí fue el público, no el guion → confianza **baja** (pista) → comparar creativos solo dentro del mismo conjunto; informar al agente de campañas.
+6. **Público abierto vs. empresas (Cajita).** A abierto $2.189 (32 conv.) vs. B empresas $2.532 (29) → el mismo creativo rinde parecido en ambos → confianza **baja** → no hace falta un guion distinto por público para la Cajita; falta saber cuál trajo empresas reales.
+7. **Escena que espanta (videos de 2025).** En 2 de 3 videos de agosto 2025 se fue el 67–71 % entre el 50 % y el 75 % del video → hay una escena en la segunda mitad que aburre o confunde → confianza **baja** (no vi los videos; datos de hace más de un año) → revisar esa parte antes de reutilizar esos videos.
+8. **Proceso (no es del guion).** El Centro de Control no tiene la opción "Meta Ads", no tiene contactos marcados así y no se actualiza desde el 28 oct 2026 → no se puede saber qué anuncio trajo empresas, cotizaciones o ventas → confianza: hecho confirmado → agregar "Meta Ads" + código del anuncio en el Centro de Control (decisión ya tomada en 02-bitacora, sección 6) y nombrar los anuncios en Meta con el código del guion.
+
+### Reglas PROPUESTAS (14 dic 2026) · PENDIENTES DE APROBACIÓN DE SOFÍA
+Estas reglas NO son obligatorias todavía. Se vuelven reglas solo si Sofía las aprueba; mientras tanto son recomendaciones. Con más rondas se pueden confirmar, ajustar o descartar.
+
+**Repetir**
+| # | Regla propuesta | Evidencia | Confianza |
+|---|---|---|---|
+| P1 | En todo video: producto real, precio "desde" y llamado a escribir **antes del segundo 5**. | Tiempo promedio 3–6 s en 8 videos; solo 2–6 % llega al final. | Media |
+| P2 | Cada campaña lleva **al menos 1–2 imágenes estáticas** con producto, precio "desde", mínimo y botón, y se pide que tengan entrega mínima para medirlas. | Imágenes $1.441 vs. videos $2.820 por conversación en oct y dic; almuerzos $1.883. | Baja-media |
+| P3 | Mensaje central = **producto concreto** (qué trae, cómo sabe, desde cuánto) + "Escríbenos y cotiza". Garantías (fecha asegurada) como apoyo. | CAJ-02 7,1 conv./1.000 vs. CAJ-03 3,9. | Baja |
+| P4 | El criterio final de un creativo es **conversaciones por 1.000 impresiones y costo por conversación** (y, cuando exista, ventas); gancho y retención solo explican el porqué. | CAJ-03 retuvo mejor y vendió menos conversaciones. | Media |
+| P5 | Comparar creativos **solo dentro del mismo conjunto/público** y con duración parecida. | Mismo video: $3.827 vs. $15.020 según el público. | Media |
+| P6 | Nombrar cada anuncio en Meta con el **código del guion** (ej. NAV26-CAJ-V02F-A). | Hoy los códigos de Meta no coinciden con los guiones y no se puede unir guion con resultado. | Alta (es de orden, no de desempeño) |
+
+**Evitar**
+| # | Regla propuesta | Evidencia | Confianza |
+|---|---|---|---|
+| E1 | Videos de 24–30 s que dejan precio, mínimo o llamado a la acción para el final. Probar cortes de 12–15 s. | Lo del final lo ve 1 de cada 17 a 50 personas que empiezan el video. | Media (la causa exacta es hipótesis hasta ver los videos) |
+| E2 | Usar "reserva tu fecha" / garantía como mensaje principal de un video para público frío. | CAJ-03: $6.973 por conversación vs. $2.136 de CAJ-02. | Baja (pista) |
+| E3 | Sacar conclusiones de rondas de menos de 7 días o de anuncios con menos de 1.000 impresiones. | Todas las rondas 2026 duraron 4–5 días. | Alta (regla ya existente en 09-metricas, se recuerda) |
+| E4 | Escribir en los textos zonas fuera de la cobertura aprobada. | Los 6 anuncios de la Cajita dicen "Envigado e Itagüí"; la regla 4 dice solo Medellín, Sabaneta y Las Palmas. | Hecho confirmado (falta que Sofía diga si la cobertura cambió) |
+
+### Contradicciones o pendientes marcados
+- **Cobertura:** los anuncios publicados de la Cajita incluyen Envigado e Itagüí; 00-reglas-agente.md (regla 4) y los guiones dicen solo Medellín, Sabaneta y Las Palmas. Pendiente que Sofía confirme cuál es la verdad y se actualice el archivo que corresponda.
+- **Códigos:** los anuncios en Meta (NAV26-CAJ-01/02/03, A/B = conjunto) no corresponden a los códigos de guiones (V01, V02F, V03, I5). Pendiente que Sofía indique qué guion es cada anuncio.
